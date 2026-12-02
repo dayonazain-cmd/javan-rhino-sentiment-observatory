@@ -1,0 +1,10 @@
+{
+  "key": "LR/emoji/word",
+  "macro_f1": 0.7789990532353328,
+  "ci": [
+    0.7537130597323971,
+    0.8043481125647992
+  ],
+  "reason": "`LR/emoji/word` terbaik secara parsimoni: macro-F1 0.779.",
+  "smoke": false
+}

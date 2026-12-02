@@ -1,0 +1,37 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+._*
+
+# IDE
+.vscode/
+.idea/
+
+# Data mentah berisi nama dan channel ID pengguna YouTube.
+# Hapus tanda # di bawah jika repo akan dipublikasikan.
+# data/comments_raw.csv
+
+# MLflow dan hasil smoke test
+mlflow.db
+mlruns/
+reports/experiments/SMOKE_*/
+
+# Phase 2
+models/
+.cache/
+data/SMOKE_*

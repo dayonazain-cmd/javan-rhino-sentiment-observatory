@@ -1,0 +1,3 @@
+# Tambahan untuk fine-tuning (GPU). Di Colab torch sudah terpasang; cukup transformers.
+torch
+transformers
